@@ -25,6 +25,7 @@ Mental-health-friendly apps — DBT-informed, polyvagal-aware, and built to be u
 | Tool | What it does | Live |
 | --- | --- | --- |
 | **[Glimmer Journal](https://github.com/sunnyskyess420/glimmer-journal)** | Polyvagal-informed journaling, guided breathing, weekly PDFs for your therapist | [glimmer-journal.vercel.app](https://glimmer-journal.vercel.app) |
+| **[Dreamlog](https://github.com/sunnyskyess420/Dreamlog)** | Dream journal with a patterns view, weekly check-ins, and a rewrite studio for recurring dreams | [dreamlog-pi.vercel.app](https://dreamlog-pi.vercel.app) |
 | **[ClearStep](https://github.com/sunnyskyess420/clearstep)** | Five free coping & DBT tools in one home | [clearstep-mocha.vercel.app](https://clearstep-mocha.vercel.app) |
 | **[DBT Skills Reference](https://github.com/sunnyskyess420/dbt-skills-reference)** | 52 fillable worksheets + crisis resources | [dbt-skills-reference.vercel.app](https://dbt-skills-reference.vercel.app/) |
 | **[Values & Priorities Homework](https://github.com/sunnyskyess420/values-homework)** | DBT values practice: daily 3 good things, diary entries, weekly reviews, therapist summaries | [sunnyskyess420.github.io/values-homework](https://sunnyskyess420.github.io/values-homework/) |
@@ -48,12 +49,6 @@ Mental-health-friendly apps — DBT-informed, polyvagal-aware, and built to be u
 ## 🏒 Sports & Schedules
 
 - **[NHL Calendar 26-27](https://github.com/sunnyskyess420/nhl-calendar)** — live scores, favorite teams, sortable standings · [live](https://nhl-calendar26-27.vercel.app/)
-
----
-
-## 🔧 In the workshop
-
-- **Dreamlog** — a private dream journal with a rewrite studio for recurring dreams. Local-only, no accounts, still being built. (Private repo, for now.)
 
 ---
 
