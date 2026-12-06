@@ -2,13 +2,15 @@
 
 I build **small, cozy tools** — for hard days, for fun, and for your walls.
 
-Based in Edmonton, Alberta. Quiet code, gentle UX, and apps that show up when life gets loud. → [my portfolio](https://sunnyskyess420.github.io/ambers-portfolio/)
+Based in Edmonton, Alberta. Everything here is free, open source, and local-first — no accounts, no ads, no tracking, and your data stays on your machine.
+
+Quiet code, gentle UX, and apps that show up when life gets loud. → [my portfolio](https://sunnyskyess420.github.io/ambers-portfolio/)
 
 ---
 
 ## 🐸 FrogPaper — a cozy AI wallpaper studio
 
-Turn prompts into wallpapers you actually want to look at.
+Turn prompts into wallpapers you actually want to look at. Free, open source, and your wallpapers stay on your device.
 
 - 🪟 [Windows app](https://github.com/sunnyskyess420/frogpaper)
 - 📱 [Android app](https://github.com/sunnyskyess420/frogpaper-mobile)
@@ -25,10 +27,13 @@ Mental-health-friendly apps — DBT-informed, polyvagal-aware, and built to be u
 | **[Glimmer Journal](https://github.com/sunnyskyess420/glimmer-journal)** | Polyvagal-informed journaling, guided breathing, weekly PDFs for your therapist | [glimmer-journal.vercel.app](https://glimmer-journal.vercel.app) |
 | **[ClearStep](https://github.com/sunnyskyess420/clearstep)** | Five free coping & DBT tools in one home | [clearstep-mocha.vercel.app](https://clearstep-mocha.vercel.app) |
 | **[DBT Skills Reference](https://github.com/sunnyskyess420/dbt-skills-reference)** | 52 fillable worksheets + crisis resources | [dbt-skills-reference.vercel.app](https://dbt-skills-reference.vercel.app/) |
+| **[Values & Priorities Homework](https://github.com/sunnyskyess420/values-homework)** | DBT values practice: daily 3 good things, diary entries, weekly reviews, therapist summaries | [sunnyskyess420.github.io/values-homework](https://sunnyskyess420.github.io/values-homework/) |
 | **[Calm Router](https://github.com/sunnyskyess420/calm-router)** | 30-second check-ins that route you to the right coping skill | [calm-router.vercel.app](https://calm-router.vercel.app) |
-| **[Tender Hours](https://github.com/sunnyskyess420/Tender-Hours)** | A gentle schedule for healing | [tender-hourz.vercel.app](https://tender-hourz.vercel.app) |
+| **[Tender Hours](https://github.com/sunnyskyess420/Tender-Hours)** | A gentle schedule for healing — timers, reminders, 14-day insights | [tender-hourz.vercel.app](https://tender-hourz.vercel.app) |
 | **[Worry Window](https://github.com/sunnyskyess420/worry-window)** | Park a worry, give it one 10-minute window | [sunnyskyess420.github.io/worry-window](https://sunnyskyess420.github.io/worry-window/) |
 | **[Emotion Mapper](https://github.com/sunnyskyess420/emotion-mapper-web)** | Log emotions, track intensity, export your data | [sunnyskyess420.github.io/emotion-mapper-web](https://sunnyskyess420.github.io/emotion-mapper-web/) |
+
+**On your own machine:** **[Pondside](https://github.com/sunnyskyess420/pondside)** — a cozy Windows companion starring Peepers the frog. One-tap check-ins, a breath that actually works, timers that do the math, and a jar that holds what's heavy. No streaks, no notifications, nothing leaves the PC.
 
 ---
 
@@ -42,7 +47,13 @@ Mental-health-friendly apps — DBT-informed, polyvagal-aware, and built to be u
 
 ## 🏒 Sports & Schedules
 
-- **[NHL Calendar 26-27](https://github.com/sunnyskyess420/nhl-calendar26-27)** — your 2026-27 NHL season schedule · [live](https://nhl-calendar26-27.vercel.app/)
+- **[NHL Calendar 26-27](https://github.com/sunnyskyess420/nhl-calendar)** — live scores, favorite teams, sortable standings · [live](https://nhl-calendar26-27.vercel.app/)
+
+---
+
+## 🔧 In the workshop
+
+- **Dreamlog** — a private dream journal with a rewrite studio for recurring dreams. Local-only, no accounts, still being built. (Private repo, for now.)
 
 ---
 
